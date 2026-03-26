@@ -1,0 +1,4 @@
+cd "/Users/danielmerna/Whisper flow/open-command"
+git remote add origin https://github.com/YOUR_USERNAME/open-command.git
+git push -u origin main
+
